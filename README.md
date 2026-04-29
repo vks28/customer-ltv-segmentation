@@ -26,7 +26,9 @@ Online retailers often treat all customers the same regardless of purchase behav
 | Time Period | December 2010 to December 2011 |
 | Raw Records | 541,909 transactions |
 | Key Columns | InvoiceNo, StockCode, Description, Quantity, InvoiceDate, UnitPrice, CustomerID, Country |
-**Dataset Link:** [UCI Online Retail Dataset](https://www.kaggle.com/code/olgaluzhetska/online-retail-cohort-analysis-and-other-stories)
+
+**Dataset Link:** [UCI Online Retail Dataset](https://archive.ics.uci.edu/dataset/352/online+retail)  
+**License:** CC BY 4.0 — Creative Commons Attribution 4.0 International
 
 ---
 
@@ -34,10 +36,10 @@ Online retailers often treat all customers the same regardless of purchase behav
 
 **PostgreSQL & pgAdmin**
 - Database creation, data cleaning, RFM scoring, business query analysis
-- SQL: CTEs, window functions (NTILE, ROW_NUMBER, PERCENTILE_CONT), CASE WHEN, aggregations, subqueries, MODE(), JOIN operations
+- SQL: CTEs, window functions (NTILE, ROW_NUMBER, PERCENTILE_CONT), CASE WHEN, aggregations, subqueries, JOIN operations
 
 **Power BI Desktop**
-- DAX measures and calculated columns, data modeling, conditional formatting, slicers, map visual, pie and donut charts
+- DAX measures and calculated columns, data modeling, conditional formatting, slicers, map visual, pie and donut charts.
 
 ---
 
